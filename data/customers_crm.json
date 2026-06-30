@@ -1,0 +1,358 @@
+[
+  {
+    "customer_id": "CUST001",
+    "name": "Priya Sharma",
+    "account_number": "SB-00412",
+    "branch": "Andheri West, Mumbai",
+    "relationship_manager": "Vikram Nair",
+    "account_type": "Savings",
+    "kyc_status": "Verified",
+    "linked_products": [
+      "FD",
+      "Credit Card"
+    ],
+    "last_complaint": {
+      "type": "Interest not credited",
+      "date": "2026-05-10",
+      "status": "Resolved"
+    }
+  },
+  {
+    "customer_id": "CUST002",
+    "name": "Rajesh Iyer",
+    "account_number": "CA-00891",
+    "branch": "Koramangala, Bangalore",
+    "relationship_manager": "Sneha Pillai",
+    "account_type": "Current",
+    "kyc_status": "Verified",
+    "linked_products": [
+      "OD Facility",
+      "Trade Finance"
+    ],
+    "last_complaint": {
+      "type": "Cheque bounce",
+      "date": "2026-06-01",
+      "status": "Pending"
+    }
+  },
+  {
+    "customer_id": "CUST003",
+    "name": "Ananya Bose",
+    "account_number": "SB-01134",
+    "branch": "Salt Lake, Kolkata",
+    "relationship_manager": "Arjun Das",
+    "account_type": "Savings",
+    "kyc_status": "Pending",
+    "linked_products": [
+      "RD"
+    ],
+    "last_complaint": {
+      "type": "KYC update delay",
+      "date": "2026-06-15",
+      "status": "Open"
+    }
+  },
+  {
+    "customer_id": "CUST004",
+    "name": "Mohammed Farhan",
+    "account_number": "SB-00567",
+    "branch": "Banjara Hills, Hyderabad",
+    "relationship_manager": "Lakshmi Reddy",
+    "account_type": "Savings",
+    "kyc_status": "Verified",
+    "linked_products": [
+      "Home Loan",
+      "Credit Card"
+    ],
+    "last_complaint": {
+      "type": "EMI deducted twice",
+      "date": "2026-05-28",
+      "status": "Resolved"
+    }
+  },
+  {
+    "customer_id": "CUST005",
+    "name": "Sunita Patel",
+    "account_number": "SB-00723",
+    "branch": "C G Road, Ahmedabad",
+    "relationship_manager": "Nikhil Shah",
+    "account_type": "Savings",
+    "kyc_status": "Verified",
+    "linked_products": [
+      "FD",
+      "Locker"
+    ],
+    "last_complaint": {
+      "type": "Unauthorized debit",
+      "date": "2026-06-10",
+      "status": "Under Investigation"
+    }
+  },
+  {
+    "customer_id": "CUST006",
+    "name": "Arjun Menon",
+    "account_number": "SB-00348",
+    "branch": "MG Road, Kochi",
+    "relationship_manager": "Divya Krishnan",
+    "account_type": "Savings",
+    "kyc_status": "Verified",
+    "linked_products": [
+      "Personal Loan"
+    ],
+    "last_complaint": {
+      "type": "Loan statement not received",
+      "date": "2026-06-18",
+      "status": "Open"
+    }
+  },
+  {
+    "customer_id": "CUST007",
+    "name": "Kavita Joshi",
+    "account_number": "SB-00999",
+    "branch": "Deccan, Pune",
+    "relationship_manager": "Rahul Deshmukh",
+    "account_type": "Savings",
+    "kyc_status": "Expired",
+    "linked_products": [
+      "Credit Card",
+      "RD"
+    ],
+    "last_complaint": {
+      "type": "Account frozen",
+      "date": "2026-06-20",
+      "status": "Open"
+    }
+  },
+  {
+    "customer_id": "CUST008",
+    "name": "Deepak Malhotra",
+    "account_number": "CA-00445",
+    "branch": "Connaught Place, Delhi",
+    "relationship_manager": "Pooja Arora",
+    "account_type": "Current",
+    "kyc_status": "Verified",
+    "linked_products": [
+      "OD Facility",
+      "FD"
+    ],
+    "last_complaint": {
+      "type": "Cheque status enquiry",
+      "date": "2026-06-05",
+      "status": "Resolved"
+    }
+  },
+  {
+    "customer_id": "CUST009",
+    "name": "Meera Nambiar",
+    "account_number": "SB-01201",
+    "branch": "Anna Nagar, Chennai",
+    "relationship_manager": "Suresh Rajan",
+    "account_type": "Savings",
+    "kyc_status": "Verified",
+    "linked_products": [
+      "Home Loan",
+      "FD"
+    ],
+    "last_complaint": {
+      "type": "Interest certificate not issued",
+      "date": "2026-04-30",
+      "status": "Resolved"
+    }
+  },
+  {
+    "customer_id": "CUST010",
+    "name": "Rohit Verma",
+    "account_number": "SB-00612",
+    "branch": "Hazratganj, Lucknow",
+    "relationship_manager": "Anjali Singh",
+    "account_type": "Savings",
+    "kyc_status": "Verified",
+    "linked_products": [
+      "Car Loan"
+    ],
+    "last_complaint": {
+      "type": "Transaction dispute",
+      "date": "2026-06-12",
+      "status": "Under Investigation"
+    }
+  },
+  {
+    "customer_id": "CUST011",
+    "name": "Fatima Sheikh",
+    "account_number": "SB-00834",
+    "branch": "Camp, Pune",
+    "relationship_manager": "Rahul Deshmukh",
+    "account_type": "Savings",
+    "kyc_status": "Verified",
+    "linked_products": [
+      "RD",
+      "Credit Card"
+    ],
+    "last_complaint": {
+      "type": "Credit card bill query",
+      "date": "2026-05-22",
+      "status": "Resolved"
+    }
+  },
+  {
+    "customer_id": "CUST012",
+    "name": "Sanjay Gupta",
+    "account_number": "CA-00302",
+    "branch": "Lajpat Nagar, Delhi",
+    "relationship_manager": "Pooja Arora",
+    "account_type": "Current",
+    "kyc_status": "Verified",
+    "linked_products": [
+      "Trade Finance",
+      "OD Facility"
+    ],
+    "last_complaint": {
+      "type": "Cheque bounce",
+      "date": "2026-06-08",
+      "status": "Pending"
+    }
+  },
+  {
+    "customer_id": "CUST013",
+    "name": "Lakshmi Subramaniam",
+    "account_number": "SB-01456",
+    "branch": "T Nagar, Chennai",
+    "relationship_manager": "Suresh Rajan",
+    "account_type": "Savings",
+    "kyc_status": "Pending",
+    "linked_products": [
+      "FD",
+      "Locker"
+    ],
+    "last_complaint": {
+      "type": "KYC document resubmission",
+      "date": "2026-06-19",
+      "status": "Open"
+    }
+  },
+  {
+    "customer_id": "CUST014",
+    "name": "Vikram Chauhan",
+    "account_number": "SB-00781",
+    "branch": "MI Road, Jaipur",
+    "relationship_manager": "Preethi Sharma",
+    "account_type": "Savings",
+    "kyc_status": "Verified",
+    "linked_products": [
+      "Home Loan"
+    ],
+    "last_complaint": {
+      "type": "EMI not reflecting",
+      "date": "2026-06-01",
+      "status": "Resolved"
+    }
+  },
+  {
+    "customer_id": "CUST015",
+    "name": "Nisha Kulkarni",
+    "account_number": "SB-00923",
+    "branch": "FC Road, Pune",
+    "relationship_manager": "Rahul Deshmukh",
+    "account_type": "Savings",
+    "kyc_status": "Verified",
+    "linked_products": [
+      "Personal Loan",
+      "RD"
+    ],
+    "last_complaint": {
+      "type": "Account freeze request",
+      "date": "2026-06-22",
+      "status": "Open"
+    }
+  },
+  {
+    "customer_id": "CUST016",
+    "name": "Arun Pillai",
+    "account_number": "SB-00234",
+    "branch": "Thrissur Main, Kerala",
+    "relationship_manager": "Divya Krishnan",
+    "account_type": "Savings",
+    "kyc_status": "Verified",
+    "linked_products": [
+      "FD",
+      "Credit Card"
+    ],
+    "last_complaint": {
+      "type": "Balance discrepancy",
+      "date": "2026-05-15",
+      "status": "Resolved"
+    }
+  },
+  {
+    "customer_id": "CUST017",
+    "name": "Ritika Bansal",
+    "account_number": "SB-01089",
+    "branch": "Sector 18, Noida",
+    "relationship_manager": "Anjali Singh",
+    "account_type": "Savings",
+    "kyc_status": "Verified",
+    "linked_products": [
+      "Car Loan",
+      "Credit Card"
+    ],
+    "last_complaint": {
+      "type": "Loan statement request",
+      "date": "2026-06-17",
+      "status": "Open"
+    }
+  },
+  {
+    "customer_id": "CUST018",
+    "name": "Suresh Babu",
+    "account_number": "CA-00678",
+    "branch": "Jubilee Hills, Hyderabad",
+    "relationship_manager": "Lakshmi Reddy",
+    "account_type": "Current",
+    "kyc_status": "Verified",
+    "linked_products": [
+      "Trade Finance",
+      "FD"
+    ],
+    "last_complaint": {
+      "type": "Cheque status",
+      "date": "2026-06-14",
+      "status": "Pending"
+    }
+  },
+  {
+    "customer_id": "CUST019",
+    "name": "Pooja Tiwari",
+    "account_number": "SB-00456",
+    "branch": "Shyam Nagar, Jaipur",
+    "relationship_manager": "Preethi Sharma",
+    "account_type": "Savings",
+    "kyc_status": "Expired",
+    "linked_products": [
+      "RD"
+    ],
+    "last_complaint": {
+      "type": "Account blocked due to KYC",
+      "date": "2026-06-21",
+      "status": "Open"
+    }
+  },
+  {
+    "customer_id": "CUST020",
+    "name": "Harish Chandran",
+    "account_number": "SB-00145",
+    "branch": "Velachery, Chennai",
+    "relationship_manager": "Suresh Rajan",
+    "account_type": "Savings",
+    "kyc_status": "Verified",
+    "linked_products": [
+      "Home Loan",
+      "FD",
+      "Credit Card"
+    ],
+    "last_complaint": {
+      "type": "Interest certificate for tax filing",
+      "date": "2026-06-16",
+      "status": "Open"
+    }
+  }
+]
